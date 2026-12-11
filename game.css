@@ -38,6 +38,8 @@ body {
     background-image: url("./Images/background_hole.png");
     border-radius: 21px;
     background-size: cover;
+    cursor: pointer;
+    touch-action: manipulation;
 }
 
 #board div img {
@@ -45,6 +47,8 @@ body {
     height: 115px;
     position: relative;
     top: 20px;
+    /* Los clics atraviesan la imagen y llegan siempre al div de la casilla */
+    pointer-events: none;
     user-select: none;
     -moz-user-select: none;
     -webkit-user-drag: none;
